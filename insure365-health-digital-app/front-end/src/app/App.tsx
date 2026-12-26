@@ -1,7 +1,12 @@
-import "../App.css";
+import "./App.css";
+import CustomerLayout from "../layouts/CustomerLayout";
 
 function App() {
-  return <></>;
+  return (
+    <>
+      <CustomerLayout />
+    </>
+  );
 }
 
 export default App;
