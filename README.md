@@ -1,5 +1,5 @@
 # dhkhtn-huynh-to-ha
-Đồ án cuối khóa Fullstack JavaScript Developer - Health Insurance Digital Platform
+Full-stack JavaScript Developer Project - Health Insurance Digital Platform
 
 # Project Disclaimer
 This is an independent educational and portfolio project developed to demonstrate my skills in UI/UX Design and Fullstack JavaScript Development.
